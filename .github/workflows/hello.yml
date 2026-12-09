@@ -4,7 +4,6 @@ name: Hello
 
 on:
   workflow_dispatch: 
-  
 
 #2 jobs
 #should be inside the workflow
