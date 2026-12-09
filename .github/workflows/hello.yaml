@@ -3,6 +3,7 @@
 name: hello
 
 on:
+  workflow_dispatch: 
   
   
 
