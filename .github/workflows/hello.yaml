@@ -1,6 +1,6 @@
 #1 workflow
 #should have a name
-name: hello
+name: Hello
 
 on:
   workflow_dispatch: 
