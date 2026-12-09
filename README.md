@@ -1,7 +1,7 @@
 #github actions pratices
 
-#concept
+##concept
 
-#1 workflow
+##1 workflow
 
-to create first action github workflow you need folder called 'github/workflow'
+to create first action github workflow you need folder called '.github/workflow'
