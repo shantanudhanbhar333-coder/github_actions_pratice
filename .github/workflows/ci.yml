@@ -30,4 +30,5 @@ jobs:
           push: true
           tags: |
             ${{ vars.DOCKERHUB_USERNAME }}/devboard-frontend:latest
+            ${{ vars.DOCKERHUB_USERNAME }}/devboard-frontend:${{ github.sha }}
      
