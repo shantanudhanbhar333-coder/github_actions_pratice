@@ -24,7 +24,7 @@ jobs:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-       - name: Build and push image
+      - name: Build and push image
         uses: docker/build-push-action@v6
         with:
           context: .
@@ -32,6 +32,3 @@ jobs:
           push: true
           tags: |
             ${{ vars.DOCKERHUB_USERNAME }}/devboard-frontend:latest
-     
-            
-     
