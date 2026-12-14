@@ -24,13 +24,14 @@ jobs:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
-      - name: Build and push image
+       - name: Build and push image
         uses: docker/build-push-action@v6
         with:
-          context: https://github.com/shantanudhanbhar333-coder/github_actions_pratice.git#3923295b4130d945b183a398fabcc2b34e83f818
+          context: .
+          file: ./Dockerfile
           push: true
-          tags:
-            - shant303/devboard-frontend:latest
-            - shant303/devboard-frontend:3923295b4130d945b183a398fabcc2b34e83f818
+          tags: |
+            ${{ vars.DOCKERHUB_USERNAME }}/devboard-frontend:latest
+     
             
      
